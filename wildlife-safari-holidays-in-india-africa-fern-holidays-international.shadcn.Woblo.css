@@ -1,0 +1,23 @@
+/* shadcn theme generated from Wildlife Safari Holidays in India & Africa | Fern Holidays International */
+:root {
+    --background: #ffffff;
+    --foreground: #000000;
+    --card: #ffffff;
+    --card-foreground: #000000;
+    --popover: #ffffff;
+    --popover-foreground: #000000;
+    --primary: #81932d;
+    --primary-foreground: #090705;
+    --ring: #81932d;
+    --secondary: #e6e1da;
+    --secondary-foreground: #140f19;
+    --muted: #e6e1da;
+    --muted-foreground: #6e6862;
+    --accent: #e6e1da;
+    --accent-foreground: #140f19;
+    --destructive: #ef4444;
+    --destructive-foreground: #f3f1ed;
+    --border: #e2ddd8;
+    --input: #e2ddd8;
+    --radius: 0.75rem;
+}

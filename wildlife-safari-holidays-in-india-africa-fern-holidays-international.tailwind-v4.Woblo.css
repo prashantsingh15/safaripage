@@ -1,0 +1,79 @@
+/* Design system extracted from Wildlife Safari Holidays in India & Africa | Fern Holidays International */
+@theme {
+
+    /* Colors */
+    --color-brand-50: oklch(0.9618 0.1278 118.9);
+    --color-brand-100: oklch(0.9394 0.0869 119.2);
+    --color-brand-200: oklch(0.9009 0.0973 118.9);
+    --color-brand-300: oklch(0.8292 0.1065 118.5);
+    --color-brand-400: oklch(0.7395 0.1177 118.7);
+    --color-brand-500: oklch(0.6289 0.1271 118.9);
+    --color-brand-600: oklch(0.5208 0.1182 119.2);
+    --color-brand-700: oklch(0.4196 0.0991 119.5);
+    --color-brand-800: oklch(0.3229 0.0774 120.9);
+    --color-brand-900: oklch(0.221 0.0523 119.7);
+    --color-brand-950: oklch(0.131 0.0314 121);
+
+    --color-neutral-50: oklch(0.9691 0.0068 67.7);
+    --color-neutral-100: oklch(0.9395 0.0086 67.7);
+    --color-neutral-200: oklch(0.9001 0.0087 67.7);
+    --color-neutral-300: oklch(0.83 0.0097 62.6);
+    --color-neutral-400: oklch(0.7413 0.011 67.7);
+    --color-neutral-500: oklch(0.6302 0.0114 67.6);
+    --color-neutral-600: oklch(0.52 0.0112 72.6);
+    --color-neutral-700: oklch(0.4197 0.0105 67.5);
+    --color-neutral-800: oklch(0.3199 0.009 67.5);
+    --color-neutral-900: oklch(0.2201 0.0074 67.4);
+    --color-neutral-950: oklch(0.1305 0.0071 71.9);
+
+    /* Spacing */
+    --spacing-1: 0.125rem;
+    --spacing-2: 0.25rem;
+    --spacing-4: 0.5rem;
+    --spacing-5: 0.625rem;
+    --spacing-7: 0.875rem;
+    --spacing-8: 1rem;
+    --spacing-11: 1.375rem;
+    --spacing-12: 1.5rem;
+    --spacing-13: 1.625rem;
+    --spacing-14: 1.75rem;
+
+    /* Border Radius */
+    --radius-xl: 0.75rem;
+    --radius-3xl: 1.625rem;
+
+    /* Shadows */
+    --shadow-lg: rgba(220, 255, 130, 0.55) 0px 0px 10px 3px;
+    --shadow-2xl: rgba(255, 255, 255, 0.35) 0px 2px 0px 0px inset, rgba(0, 0, 0, 0.18) 0px -6px 12px 0px inset, rgba(47, 34, 25, 0.4) 0px 18px 30px -10px;
+
+    /* Typography */
+    --text-9.5px: 0.5938rem;
+    --text-10.5px: 0.6563rem;
+    --text-11px: 0.6875rem;
+    --text-11.5px: 0.7188rem;
+    --text-12px: 0.75rem;
+    --text-12.5px: 0.7813rem;
+    --text-13px: 0.8125rem;
+    --text-13.5px: 0.8438rem;
+    --text-14px: 0.875rem;
+    --text-14.5px: 0.9063rem;
+    --text-15px: 0.9375rem;
+    --text-15.5px: 0.9688rem;
+    --text-16px: 1rem;
+    --text-16.5px: 1.0313rem;
+    --text-17px: 1.0625rem;
+    --text-18px: 1.125rem;
+    --text-20px: 1.25rem;
+    --text-21px: 1.3125rem;
+    --text-22px: 1.375rem;
+    --text-24px: 1.5rem;
+    --text-26px: 1.625rem;
+    --text-31.62px: 1.9763rem;
+    --text-37.944px: 2.3715rem;
+    --text-42px: 2.625rem;
+    --text-42.16px: 2.635rem;
+    --text-48.484px: 3.0303rem;
+    --text-52.7px: 3.2938rem;
+    --text-65.348px: 4.0842rem;
+    --text-131.75px: 8.2344rem;
+}

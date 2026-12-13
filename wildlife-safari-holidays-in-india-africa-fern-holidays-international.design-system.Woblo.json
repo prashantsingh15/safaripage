@@ -1,0 +1,118 @@
+{
+  "name": "Wildlife Safari Holidays in India & Africa | Fern Holidays International",
+  "description": "Wildlife safaris by Fern Holidays International: tiger reserves in India and Masai Mara, Serengeti & Okavango in Africa. Call 011-4182-7527 to plan yours.",
+  "ogImage": "https://fernholidaysinternational.com/assets/safari/images/animals/safari1.webp",
+  "colors": {
+    "primary": {
+      "50": "#faf7f5",
+      "100": "#f5efeb",
+      "200": "#e7d9d0",
+      "300": "#d8bdac",
+      "400": "#c39679",
+      "500": "#a8714f",
+      "600": "#926245",
+      "700": "#764f37",
+      "800": "#5a3d2a",
+      "900": "#432f23",
+      "950": "#2b1f17"
+    },
+    "secondary": {
+      "50": "#f9f8f6",
+      "100": "#f2f0ed",
+      "200": "#e6e1da",
+      "300": "#cec4b6",
+      "400": "#b2a18a",
+      "500": "#988467",
+      "600": "#806f56",
+      "700": "#675946",
+      "800": "#4f4435",
+      "900": "#3b342b",
+      "950": "#27221c"
+    },
+    "accent": {
+      "50": "#faf7f5",
+      "100": "#f5efeb",
+      "200": "#e7d9d0",
+      "300": "#d8bdac",
+      "400": "#c39679",
+      "500": "#A8714F",
+      "600": "#926245",
+      "700": "#764f37",
+      "800": "#5a3d2a",
+      "900": "#432f23",
+      "950": "#2b1f17"
+    },
+    "neutral": {
+      "50": "#ffffff",
+      "100": "#f0f0f0",
+      "200": "#dbdbdb",
+      "300": "#c2c2c2",
+      "400": "#9e9e9e",
+      "500": "#808080",
+      "600": "#6b6b6b",
+      "700": "#575757",
+      "800": "#424242",
+      "900": "#333333",
+      "950": "#212121"
+    },
+    "success": "#22c55e",
+    "warning": "#f59e0b",
+    "error": "#ef4444"
+  },
+  "typography": {
+    "fontFamily": {
+      "sans": "Jost",
+      "display": "Marcellus"
+    },
+    "fontSize": {
+      "xs": "0.594rem",
+      "sm": "0.781rem",
+      "base": "0.969rem",
+      "lg": "1.25rem",
+      "xl": "1.625rem",
+      "2xl": "2.372rem",
+      "3xl": "3.03rem",
+      "4xl": "4.084rem"
+    },
+    "fontWeight": {
+      "normal": "400",
+      "medium": "500",
+      "semibold": "600"
+    },
+    "lineHeight": {
+      "tight": "1.25",
+      "normal": "1.5",
+      "relaxed": "1.75"
+    }
+  },
+  "spacing": {
+    "0": "0",
+    "1": "0.125rem",
+    "2": "0.5rem",
+    "4": "0.875rem",
+    "6": "1.375rem",
+    "7": "1.625rem"
+  },
+  "borderRadius": {
+    "none": "0",
+    "sm": "0.75rem",
+    "md": "0.875rem",
+    "lg": "1.625rem",
+    "xl": "50%",
+    "2xl": "6.1875rem",
+    "full": "9999px"
+  },
+  "shadows": {
+    "sm": "rgba(220, 255, 130, 0.55) 0px 0px 10px 3px",
+    "md": "rgba(255, 200, 120, 0.45) 0px 0px 120px 40px",
+    "lg": "rgb(255, 255, 255) 0px 1px 0px 0px inset, rgba(47, 34, 25, 0.4) 0px 24px 44px -34px",
+    "xl": "rgba(255, 255, 255, 0.35) 0px 2px 0px 0px inset, rgba(0, 0, 0, 0.18) 0px -6px 12px 0px inset, rgba(47, 34, 25, 0.4) 0px 18px 30px -10px"
+  },
+  "gradients": {
+    "brand-1": "radial-gradient(60% 50% at 50% 0%, rgb(247, 243, 238) 0%, rgb(255, 255, 255) 70%)",
+    "brand-2": "linear-gradient(145deg, rgb(167, 179, 154), rgb(111, 125, 99))",
+    "brand-3": "linear-gradient(145deg, rgb(91, 70, 54), rgb(42, 29, 20))",
+    "brand-4": "linear-gradient(rgb(210, 141, 106) 0px, rgb(210, 141, 106) 30%, rgb(255, 255, 255) 30%, rgb(255, 255, 255) 100%)",
+    "brand-5": "linear-gradient(145deg, rgb(207, 157, 119), rgb(154, 99, 67))"
+  }
+}

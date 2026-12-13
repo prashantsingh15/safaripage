@@ -1,0 +1,23 @@
+<svg viewBox="0 0 600 470" class="mg-map" role="img" aria-label="Map of the Great Migration loop through the Serengeti and Masai Mara" xmlns="http://www.w3.org/2000/svg">
+  <defs><radialGradient id="mgLand" cx="50%" cy="55%" r="60%"><stop offset="0" stop-color="#efe3cf"/><stop offset="1" stop-color="#e6d6bc"/></radialGradient></defs>
+  <path d="M0 120Q40 90 60 160T30 330Q10 380 0 400Z" fill="#cfdde0" opacity=".9"/>
+  <text x="14" y="250" class="mg-lbl water">L. Victoria</text>
+  <path d="M120 40Q300 10 470 60Q560 110 540 260Q520 420 380 450Q220 470 140 380Q80 300 100 160Q105 80 120 40Z" fill="url(#mgLand)"/>
+  <path d="M300 70Q370 60 430 95Q440 120 420 140Q360 150 300 135Q270 110 300 70Z" fill="#d9c4a2" opacity=".75"/>
+  <path d="M200 160Q300 150 400 170Q470 220 460 320Q430 410 340 420Q260 410 220 340Q160 260 200 160Z" fill="#d9c4a2" opacity=".55"/>
+  <circle cx="455" cy="400" r="24" fill="#cbb48f" opacity=".7"/>
+  <path d="M110 142Q300 128 560 150" fill="none" stroke="#8b7a64" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="470" y="132" class="mg-lbl ctry">KENYA</text><text x="470" y="170" class="mg-lbl ctry">TANZANIA</text>
+  <path d="M230 70Q280 90 320 120T420 150" fill="none" stroke="#88a7b3" stroke-width="3" stroke-linecap="round"/>
+  <path d="M140 250Q200 236 250 240T310 232" fill="none" stroke="#88a7b3" stroke-width="2.5" stroke-linecap="round"/>
+  <path id="mgPath" d="M360 405C330 380 315 350 300 322C270 300 215 285 172 258C150 230 190 190 238 166C270 140 300 120 322 108C360 96 405 112 422 148C440 190 446 232 432 268C420 315 395 360 360 405Z" fill="none" stroke="#A8714F" stroke-width="2" stroke-dasharray="1 9" stroke-linecap="round" class="mg-route"/>
+  <g class="mg-stops">
+    <g><circle cx="360" cy="398" r="5"/><text x="372" y="420" class="mg-lbl">Ndutu &amp; south</text></g>
+    <g><circle cx="300" cy="300" r="5"/><text x="312" y="304" class="mg-lbl">Central Serengeti</text></g>
+    <g><circle cx="175" cy="255" r="5"/><text x="112" y="282" class="mg-lbl">Western Corridor</text></g>
+    <g><circle cx="330" cy="110" r="5"/><text x="262" y="78" class="mg-lbl">Masai Mara</text></g>
+    <g><circle cx="430" cy="262" r="5"/><text x="442" y="266" class="mg-lbl">Eastern Serengeti</text></g>
+    <g><circle cx="455" cy="400" r="3"/><text x="470" y="404" class="mg-lbl">Ngorongoro</text></g>
+  </g>
+  <g id="mgHerd" class="mg-herd" transform="translate(394.675537109375 354.80706787109375)" style=""><circle r="20" class="pulse"/><circle r="15" fill="#2F2219"/><g transform="translate(-11 -10) scale(.4)" fill="#fff"><g transform="translate(0 0) scale(1 1)"><path d="M10 22Q12 12 24 10Q34 8 42 12Q48 14 50 18L56 26Q58 30 54 31L48 26Q44 24 42 26V36H39L38 27Q30 28 22 27L20 36H17L16 26Q12 25 10 22Z"/><path d="M47 13q4-5 9-3M10 20q-6 2-6 10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></g></g></g>
+</svg>
